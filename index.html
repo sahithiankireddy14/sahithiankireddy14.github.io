@@ -1,997 +1,316 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-
     <title>Sahithi Ankireddy</title>
 
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600" />
+    <!-- Google Fonts -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+    />
     <link rel="stylesheet" href="css/all.min.css" />
     <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="slick/slick.css"/>
-    <link rel="stylesheet" href="slick/slick-theme.css"/>
-    <link rel="stylesheet" href="css/magnific-popup.css">
-    <link rel="stylesheet" href="css/templatemo-dream-pulse.css" />
-      <link rel="stylesheet" href="css/styles.css" />
-
+    <style>
+        /* General Styling */
+        body {
+          font-family: "Poppins", sans-serif;
+          color: #333;
+          background-color: #f9f9f9;
+          margin: 0;
+          padding: 0;
+        }
+      
+        /* Sidebar Styling */
+        #tmSidebar {
+          width: 260px;
+          background-color: #660000; /* Deep Maroon */
+          height: 100vh;
+          position: fixed;
+          padding: 20px;
+          text-align: center;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        }
+      
+        #tmSidebar h4 {
+          font-size: 1.5rem;
+          font-weight: 600;
+          color: #fff;
+          margin-top: 20px;
+          margin-bottom: 30px;
+        }
+      
+        #tmSidebar ul {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+        }
+      
+        #tmSidebar ul li {
+          margin-bottom: 25px; /* Add spacing between nav items */
+        }
+      
+        #tmSidebar a {
+          color: #fff;
+          font-size: 1rem;
+          text-decoration: none;
+          padding: 10px 0;
+          display: block;
+          text-align: center;
+          border-radius: 5px;
+          transition: background-color 0.3s ease, color 0.3s ease;
+        }
+      
+        #tmSidebar a:hover {
+          background-color: #5a5a5a; /* Neutral Gray hover */
+          color: #e6e6e6; /* Light gray text color */
+        }
+      
+        /* Social Links Styling */
+        .tm-social-links {
+          display: flex;
+          justify-content: center;
+          gap: 20px; /* Add space between icons */
+          margin-top: 20px;
+        }
+      
+        .tm-social-links a {
+          font-size: 2rem; /* Bigger icons */
+          color: #ffffff; /* White icons */
+          transition: color 0.3s ease;
+        }
+      
+        .tm-social-links a:hover {
+          color: #0044cc; /* Blue hover effect for icons */
+        }
+      
+        /* Footer Styling */
+        footer {
+          color: #ffffff;
+          font-size: 0.8rem; /* Smaller footer text */
+          text-align: center;
+          margin-top: 20px;
+        }
+      
+        footer a {
+          color: #ffffff;
+          text-decoration: none;
+        }
+      
+        footer a:hover {
+          text-decoration: underline;
+        }
+      
+        footer p {
+          margin: 5px 0;
+        }
+      
+        /* Main Content */
+        main {
+          margin-left: 280px; /* Adjust for sidebar width */
+          padding: 40px;
+          max-width: 1000px; /* Make content wider */
+        }
+      
+        .tm-section {
+          margin-bottom: 60px; /* Spacing between sections */
+        }
+      
+        .tm-section-title {
+          font-size: 2.5rem; /* Section titles larger */
+          font-weight: 600;
+          color: #0044cc;
+          margin-bottom: 30px; /* Add space below title */
+        }
+      
+        .des {
+          line-height: 1.8; /* Readability improvement */
+          font-size: 1rem;
+          margin-bottom: 20px;
+          color: #444;
+        }
+      
+        p {
+          margin-bottom: 20px;
+          line-height: 1.8;
+        }
+      
+        ol {
+          padding-left: 20px;
+        }
+      
+        ol li {
+          margin-bottom: 25px;
+        }
+      
+        /* Buttons */
+        .btn {
+          font-weight: 500;
+          color: #0044cc;
+          border: 1px solid #0044cc;
+          margin-top: 10px; /* Larger spacing above buttons */
+          padding: 7px 15px;
+          text-decoration: none;
+          display: inline-block;
+          transition: all 0.3s ease;
+        }
+      
+        .btn:hover {
+          background-color: #0044cc;
+          color: #fff;
+        }
+      
+        /* Responsive Design */
+        @media (max-width: 768px) {
+          #tmSidebar {
+            position: static;
+            width: 100%;
+            height: auto;
+          }
+      
+          main {
+            margin-left: 0;
+            padding: 20px;
+            max-width: 100%; /* Ensure content fits full width */
+          }
+        }
+      </style>
+      
+      
+      
   </head>
-  <body class="bg">
-    <main class=" container-fluid ">
-      <div class="row ">
-          <nav id="tmSidebar" class="tm-bg-black-transparent  tm-sidebar ">
-            <button class="navbar-toggler" type="button" aria-label="Toggle navigation">
-              <i class="fas fa-bars"></i>
-            </button>
-            <div class="tm-sidebar-sticky  bg-red">
-              <div class="">
-                <!--  <h4 class="font-weight-bold large mt-4 ">Sahithi Ankireddy tm-brand-box </h5>-->
-                <div class="text-center mt-4">
-                      <img src="img/Logo.jpg" class="img-fluid img-thumbnai mx-auto myLogo small mt-0" alt="picture">
-                </div>
-                <div class="text-center text-white small">
-                  <h4 class="font-weight-bold mt-4">Sahithi Ankireddy </h4>
-                </div>
-              </div>
-              <ul id="tmMainNav" class="nav flex-column text-uppercase text-right tm-main-nav mt-2">
-                <li class="nav-item">
-                  <a href="#about" class="nav-link">
-                    <span class="d-inline-block mr-2 small" style="text-transform: capitalize; font-size: 15px;">About Me</span>
-                    <span class="d-inline-block tm-white-rect"></span>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="#papers" class="nav-link">
-                    <span class="d-inline-block mr-2 small" style="text-transform: capitalize; font-size: 15px;">Research Projects</span>
-                    <span class="d-inline-block tm-white-rect"></span>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="#volunteer" class="nav-link">
-                    <span class="d-inline-block mr-2 small" style="text-transform: capitalize; font-size: 15px;">Volunteering & Experience</span>
-                    <span class="d-inline-block tm-white-rect"></span>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="#awards" class="nav-link">
-                    <span class="d-inline-block mr-2 small" style="text-transform: capitalize; font-size: 15px;">Honors & Awards</span>
-                    <span class="d-inline-block tm-white-rect"></span>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="#Gallery" class="nav-link">
-                    <span class="d-inline-block mr-2 small" style="text-transform: capitalize; font-size: 15px;">Gallery</span>
-                    <span class="d-inline-block tm-white-rect"></span>
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a href="#contact" class="nav-link">
-                    <span class="d-inline-block mr-2 small" style="text-transform: capitalize; font-size: 15px;">Contact</span>
-                    <span class="d-inline-block tm-white-rect"></span>
-                  </a>
-                </li>
-
-
-              </ul>
-              <ul class="nav flex-row tm-social-links mt-3 pt-3 ">
-
- <li class="nav-item">
-   <a target="_blank" href="https://github.com/sahithiankireddy14" class="nav-link tm-social-link">
-     <i class="fab fa-github"></i>
-   </a>
- </li>
- <li class="nav-item">
-   <a target="_blank" href="https://www.linkedin.com/in/sahithiankireddy/" class="nav-link tm-social-link">
-     <i class="fab fa-linkedin-in"></i>
-   </a>
- </li>
-</ul>
-<footer class="text-center text-white small">
- <p class="mb-0 mb-1">Copyright 2022 </p>
- <p class="mb-0">
-   <a rel="nofollow" href="#" class="tm-footer-link"> Sahithi Ankireddy</a>
- </p>
-</footer>
-
-            </div>
-          </nav>
-     </div>
-   </main>
-
-         <!-- About Section -->
-          <div class="tm-section-wrap bg-white text-justify">
-            <section id="about" class="row tm-section ">
-              <div class="col-xl-12">
-                <div class="w-100 tm-double-border-1 tm-border-gray ">
-                  <div class="tm-double-border-2 tm-border-gray tm-box-pad">
-                    <div class="tm-section-half">
-                        <h2 class="tm-section-title tm-color-primary mb-2">About Me</h2>
-                        <p class="mb-3 des " id = "aboutme">
-                          <b>I’m Sahithi, </b> an second-year undergraduate student at Caltech. I have a passion for computer science and research in specifically topics ranging from machine and deep learning to cloud computing. Since my freshman year of high school, I've participated in state or national competitions for research, and I'm a 2021 ACM/CSTA Culter-Bell Prize Recipient.  
-
-                           I’m also eager to address social issues in my community and led a mental-health awareness campaign in addition to organizing a book drive for hospitalized children. On the side, I train in martial arts and enjoy traveling.
-                         </p>
-                        <p class="mb-0" id="cv">
-                          Here's my <a href="https://github.com/sahithiankireddy14/sahithiankireddy14.github.io/blob/main/pdf%20files/Sahithi_Ankireddy_Resume_SWE.pdf"> resume </a> and my
-                          <a href="#contact" style="color: #7a92fa;font-style: normal"> contact info. </a>
-                        </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section> <div class="line"></div>
+  <body>
+    <!-- Sidebar -->
+    <nav id="tmSidebar">
+        <div>
+          <div class="text-center">
+            <img
+              src="img/Logo.jpg"
+              class="img-fluid img-thumbnail myLogo"
+              alt="logo"
+              style="border-radius: 50%; width: 150px; margin-top: 20px;"
+            />
           </div>
-         <!--End About Section -->
-
-
-         <!-- Research Section -->
-          <div class="tm-section-wrap bg-white text-justify ">
-            <section id="papers" class="row tm-section ">
-              <div class=" col-xl-12 ">
-                <div class="w-100 tm-double-border-1 tm-border-gray ">
-                  <div class="tm-double-border-2 tm-border-gray tm-box-pad">
-                    <div class="tm-section-half">
-                        <h2 class="tm-section-title tm-color-primary mb-2">Research Projects</h2>
-                        <p class="mb-1">
-                        <b>Brain Tumor Detection and Segmentation using Computer Vision, 2019-2020</b> <br>
-                       </p>
-                        <p class="publication">
-                            <i class="small">presented at 2020 IEEE MIT URTC and will be published in IEEE Xplore Journal as part of proceedings</i>
-                        </p>
-                        <p class="des">
-                            The application is designed to take in 2D MRI images and will then detect and segment the tumor using a convolutional neural network. Specifically, I implemented a Mask R CNN segmentation model through transfer learning. I also used Google Cloud Services for 6 vCPUs and 60 GB memory Linux server running Ubuntu to train the neural network.
-                        </p>
-                       <div  class="pappers mb-3" >
-                         <a role="button" target="_blank"  href="https://arxiv.org/abs/2011.08185"
-                          class="papers-btn pbtn1 btn-outline-primary btn-sm">arXiv</a>
-                         <a role="button" target="_blank" href="https://github.com/sahithiankireddy14/sahithiankireddy14.github.io/blob/main/pdf%20files/BTD-computer%20vision-slides.pdf"
-                          class="papers-btn pbtn2 btn-outline-secondary">Slides</a>
-                         <a role="button" target="_blank"  href="https://github.com/sahithiankireddy14/sahithiankireddy14.github.io/blob/main/pdf%20files/BTD-computer%20vision-poster.pdf"
-                          class="papers-btn pbtn3 btn-outline-info">Poster</a>
-                       </div>
-                       <p class="mb-1">
-                         <b>Diagnosis of Heart Disease Using Machine Learning and Deep Neural Networks, 2018-2020</b> <br>
-                       </p>
-                        <p class=" d-flex ">
-                         <i class="small "> won Best Paper Award at 2019 IEEE MIT URTC and presented at Northwestern Undergraduate Research and Arts Exposition. It’s pending publication in IEEE Xplore as part of proceedings.</i>
-                          </p>
-                          <p class="des">
-                            I developed an application for assistive heart disease diagnosis. I utilized Google
-                            TensorFlow and scikit-learn to develop machine learning models and neural networks.
-                            Then, I applied various optimization and hyper parametrization like the Grid Search Algorithm to increase the accuracy prediction rate of heart disease.
-
-                          </p>
-                       <div class="pappers  mb-3" >
-                         <a role="button" target="_blank"  href="https://arxiv.org/abs/2007.12998" class="papers-btn pbtn1 btn-outline-primary btn-sm">arXiv</a>
-                           <a role="button" target="_blank"  href="https://expo.undergradresearch.northwestern.edu/presentations/2019/a-novel-approach-to-the-diagnosis-of-heart-disease-using-machine-learning-and-deep-neural-networks/" class="papers-btn pbtn2 btn-outline-secondary">Northwestern</a>
-                         <a role="button" target="_blank" href="https://github.com/sahithiankireddy14/sahithiankireddy14.github.io/blob/main/pdf%20files/HD%20diagnosis%20-ML-DNN-slides.pdf"
-                         class="papers-btn pbtn3 btn-outline-secondary">Slides</a>
-                         <a role="button" target="_blank"  href="https://github.com/sahithiankireddy14/sahithiankireddy14.github.io/blob/main/pdf%20files/HD%20diagnosis%20-ML-DNN-poster.pdf"
-                          class="papers-btn pbtn4 btn-outline-info">Poster</a>
-                       </div>
-
-
-                       <p class="mb-1">
-                       <b>Correlation Between GPS Error Signals and Geomagnetic Activity in the Ionosphere, 2017-2018</b> <br>
-                      </p>
-                        <p class="publication d-flex">
-                            <i class="small">presented at 2018 Northwestern Undergraduate Research and Arts Exposition</i>
-                        </p>
-                       <p class="des">
-                          Investigated GPS errors and geomagnetic
-                           activity in the ionosphere to discover affected systems,
-                           helping industries relying heavily on geolocation devices
-                       </p>
-                       <div class="pappers  mb-3" >
-                           <a role="button" target="_blank"  href="https://expo.undergradresearch.northwestern.edu/presentations/2018/correlation-between-GPS-error-signals-and-geomagnetic-activity-in-the-ionosphere/" class="papers-btn pbtn1 btn-outline-secondary">Northwestern</a>
-                         <a role="button" target="_blank"  href="https://github.com/sahithiankireddy14/sahithiankireddy14.github.io/blob/main/pdf%20files/GPS%20error%20signals%20paper.pdf"
-                          class="papers-btn pbtn2 btn-outline-primary btn-sm">Paper</a>
-                       
-                         <a role="button" target="_blank"  href="https://github.com/sahithiankireddy14/sahithiankireddy14.github.io/blob/main/pdf%20files/GPS%20error%20signals-poster.pdf"
-                          class="papers-btn pbtn4 btn-outline-info">Poster</a>
-                       </div>
-
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-
-            </section><div class="line"></div>
-          </div>
-         <!--End Research Section -->
-
-
-
-         <!-- VOLUNTEERING  Section -->
-          <div class="tm-section-wrap bg-white text-justify">
-            <section id="volunteer" class="row tm-section ">
-              <div class=" col-xl-12 ">
-                <div class="w-100 tm-double-border-1 tm-border-gray ">
-                  <div class="tm-double-border-2 tm-border-gray tm-box-pad">
-                    <div class="tm-section-half">
-                        <h2 class="tm-section-title tm-color-primary mb-2">Experience & Volunteering</h2>
-
-                        <p class="mb-1">
-                          <b>NASA JPL,</b><span style="font-style: italic"> Machine Learning Research Intern   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
-                             09/2022 - Present</span> <br>
-                          </p>
-                          <p class="des">
-                           I'm working on machine learning interpretability for a Martian frost classifier with methods such as Grad-CAM and This Looks Like That. 
-                          </p>
-
-
-                 <p class="mb-1">
-                        <b>Google,</b><span style="font-style: italic"> STEP Intern   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
-                           06/2022 - 09/2022</span> <br>
-                        </p>
-                        <p class="des">
-                         I developed a full stack internal dashboard tool for custom search and analysis of
-remote procedure calls routed through a distributed proxy service. Specifically, I created an interface with a C++ backend and a JS, HTML, CSS
-frontend that enables user-friendly querying via SQL and generates insightful
-analysis and visualizations through the Google Charts API.
-                        </p>
-
-
-                         <p class="mb-1">
-                        <b>UChicago,</b><span style="font-style: italic"> Research Assistant   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
-                           06/2021 - 08/2021</span> <br>
-                        </p>
-                        <p class="des">
-
-                          I was on the Chameleon Cloud (NSF-funded cloud computing testbed) team, working the CHI@Edge testbed, which provides support for edge computing research. I specfically was enganged in developing a cloud-based pipeline for driving autonomous cars with CHI@Edge and Docker.
-
-                      
-                        </p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                        <p class="mb-1">
-                        <b>Youth Advocates for Change,</b><span style="font-style: italic"> Leader   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
-                           08/2019 - 05/2021</span> <br>
-                        </p>
-                        <p class="des">
-                            I’ve initiated digital and in-person campaigns, where focuses have been on mental health, drug abuse prevention, and racial equality. I’ve held community discussions, including meeting with Congressman Raja Krishnamoorthi for anti-bullying. In addition, I led the WellnessWednesday mental health social media campaign, started the InterconnectED Podcast, and organized a book drive with over 2000 books for hospitalized children. Currently, I’m planning a racial equity online summit.
-                        </p>
-
-                        <p class="mb-1">
-                        <b>CompSci Kids,</b><span style="font-style: italic"> Leadership Team   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
-                           09/2018 – 05/2021  </span>
-                        </p>
-
-                        <p class="des">
-                            I mentored K-8th graders in computer science, designed curriculum and activities for grade levels,
-                            organized guest speaker events, and created educational videos and online content.
-                        </p>
-
-                        <p class="mb-1">
-                        <b>Girl Genius,</b><span style="font-style: italic"> Partnerships Manager   &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
-                           6/2020 – 05/2021  </span>
-                        </p>
-
-                        <p class="des">
-                          I’ve found and contacted organizations for partnerships, followed up with
-                            partnerships in a timely manner, and brainstormed new workshop, panel and
-                            conference ideas
-
-                        </p>
-
-
-                        <p class="mb-1">
-                        <b>National Karate,</b><span style="font-style: italic"> 1st Degree Black Belt    &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
-                           06/2017 - Present </span>
-                        </p>
-
-                        <p class="des">
-                          I train 4 times a week in sparring, self-defense, and form.
-                          I also attend bi-annual tournament and have won first various times the past 4 years.
-                          In addition, I help younger belts with their form and self-defense techniques.
-
-                        </p>
-
-
-                        <p class="mb-1">
-                            <b>Feed My Starving Children</b> <span style="font-style: italic">  &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
-                               06/2012 - 05/2021   </span>
-                        </p>
-
-                        <p class="des">
-                            I’ve packed nutritional meals to distribute to malnourished kids all over the world.
-                        </p>
-
-
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-
-            </section><div class="line"></div>
-          </div>
-         <!--End VOLUNTEERING  Section -->
-
-
-         <!-- Awards  Section -->
-          <div class="tm-section-wrap bg-white text-justify">
-            <section id="awards" class="row tm-section ">
-              <div class=" col-xl-12 ">
-                <div class="w-100 tm-double-border-1 tm-border-gray ">
-                  <div class="tm-double-border-2 tm-border-gray tm-box-pad">
-                    <div class="tm-section-half mt-0 p-0">
-                        <h2 class="tm-section-title  tm-color-primary mb-2">Honors & Awards </h2>
-
-                        <h5 class=" tm-color-primary mb-2"> Computer Science Research Showcase and Competitions:  </h5>
-                        <ul id="award">
-
-
-
-                              <li>
-                                 <p class="mb-1 des">
-
-                                 <a target="_blank" href="https://csteachers.org/stories/acm-and-csta-announce-the-2020–21-cutler-bell-prize-winners">
-                                     <span>  <b>  ACM/CSTA Cutler-Bell Prize for Excellence in High School Computing,  </b> </span> </a>
-                                 <span style="font-style: italic"> 2021</span> <br>  <span style="font-style: italic">One among the only 4 students selected around the nation</span> <br>
-                                 </p>
-
-
-                             </li>
-
-
-
-
-                             <li>
-                                 <p class="mb-1 des">
-
-                                 <a target="_blank" href="https://abstracts.societyforscience.org/Home/FullAbstract?Category=Any%20Category&Finalist=Ankireddy&AllAbstracts=True&FairCountry=Any%20Country&FairState=Any%20State&ProjectId=17847">
-                                     <span>  <b>	Intel International Science and Engineering Fair (ISEF) Finalist in Robotics and Intelligent Machines,  </b> </span> </a>
-                                 <span style="font-style: italic"> 2019</span> <br>  <span style="font-style: italic">One among the 1800 students selected around the globe</span> <br>
-                                 </p>
-
-
-                             </li>
-
-                             <li>
-
-
-                                 <p class="mb-1 des">
-
-                                     <a target="_blank" href=" https://tinyurl.com/yxvgg7a5">
-                                         <span>  <b>	Best Paper Award at IEEE MIT Undergraduate Research Technology Conference (URTC), </b> </span> </a>
-                                     </b><span style="font-style: italic"> 2019</span> <br>
-                                      <span style="font-style: italic">Top paper out of 110 selected papers at a Collegiate Level Conference</span> <br>
-                                 </p>
-
-
-                             </li>
-
-                             <li>
-                                 <p class="mb-1 des">
-
-                                         <span>  <b>	3 years Best in Category award at Illinois Junior Academy of Science (IJAS), </b> </span>
-                                     </b><span style="font-style: italic"> 2018 | 2019 |2020</span> <br>
-                                      <span style="font-style: italic">Top project in computer science category at regional and state fairs for 3 years</span> <br>
-                                 </p>
-                             </li>
-
-                             <li>
-                                 <p class="mb-1 des">
-
-                                         <span>  <b>	2-time Junior Science and Humanities (JSHS) Chicago Region Finalist,  </b> </span>
-                                     </b><span style="font-style: italic">  2019 |2020</span> <br>
-                                      <span style="font-style: italic">Project Selected for Oral and Poster presentation for 2 years </span> <br>
-                                 </p>
-                             </li>
-                           </ul>
-
-
-                             <h5 class=" tm-color-primary mb-2">Business & Community: </h5>
-                         <ul id="award">
-
-                           <li>
-                              <p class="mb-1 des">
-                                <a target="_blank" href=" https://adc.d211.org/Page/7939">
-                                      <span>  <b> Business Professionals of America (BPA) 1st Place at Nationals for Global Marketing Team,    </b> </span> </a>
-
-                                <span style="font-style: italic"> 2019</span> <br>
-                                <span style="font-style: italic">  One team awarded first place among 30 teams at national level</span>
-                              </p>
-                           </li>
-
-                           <li>
-                               <p class="mb-1 des">
-
-                                       <span>  <b>	2-time National BPA Qualifier,</b> </span>
-                                   </b><span style="font-style: italic"> 2019 | 2020</span> <br>
-                                    <span style="font-style: italic">  Qualified for nationals in tech and marketing events </span> <br>
-                               </p>
-                           </li>
-
-                           <li>
-                               <p class="mb-1 des">
-
-                                       <span>  <b>	2-time Recipient of President’s Volunteer Service Gold Award, </b> </span>
-                                   </b><span style="font-style: italic"> 2019 | 2020</span> <br>
-                                    <span style="font-style: italic">  Completed 350+ hours of volunteer service for various community causes </span> <br>
-                               </p>
-                           </li>
-
-			<li>
-                               <p class="mb-1 des">
-
- <a target="_blank" href="https://www.villageofschaumburg.com/i-want-to/volunteer-donate/volunteer-of-the-year">
-                                      <span>  <b> Village of Schaumburg Volunteer Organization of Year Award as part of Youth Advocates for Change Leadership,    </b> </span> </a>
-
-                                   </b><span style="font-style: italic">2020</span> <br>
-                                    <span style="font-style: italic"> Recognized by city as top volunteer organization for the campaigns and events I was heavily involved in initiating </span> <br>
-                               </p>
-                           </li>
-
-
-                         </ul>
-
-
-                           <h5 class=" tm-color-primary mb-2">Computing:  </h5>
-                         <ul id="award">
-
-
-
-
-
-
-                             <li>
-
-                                 <p class="mb-1 des">
-                                     <a target="_blank" href="http://www.usaco.org/current/data/feb20_bronze_results.html">
-                                         <span>  <b>	USA Computing Olympiad (USACO) Silver Division,     </b> </span> </a>
-                                     <span style="font-style: italic"> 2020</span> <br>
-                                      <span style="font-style: italic">Scored 846 out of 1000 and officially qualified for Silver Division </span>
-                                 </p>
-
-                             </li>
-
-                             <li>
-                                 <p class="mb-1 des">
-
-                                     <a target="_blank" href="https://www.aspirations.org/user/144121">
-                                          <b> 2021 National Honorable Mention and 2020 Northern Illinois Affiliate Winner for NCWIT Aspirations in Computing Award,</b> </a>
-
-                                     <span style="font-style: italic"> 2020 | 2021 </span>
-                                     <br>
-                                     <span style="font-style: italic">National Center for Women in Technology honors students for computing-related accomplishments, leadership ability, and academic performance </span>
-                                     <br>
-
-
-                                 </p>
-
-                             </li>
-
-
-
-
-
-                             <li>
-                                 <p class="mb-1 des">
-                                     <b>Intel Excellence in Computer Science Award,  </b>
-                                     <span style="font-style: italic"> 2019</span> <br>
-                                      <span style="font-style: italic">Selected by Intel as top CS project in Chicago regional fair </span> <br>
-                                 </p>
-
-                             </li>
-
-                             <li>
-                                 <p class="mb-1 des">
-                                     <b>	IJAS Region 6 American Statistical Association Award,  </b>
-                                     <span style="font-style: italic"> 2019</span> <br>
-
-                                 </p>
-
-                             </li>
-
-
-                             <li>
-                                 <p class="mb-1 des">
-                                     <b>	BPA Top 18 at Nationals in Computer Security,  </b>
-                                     <span style="font-style: italic"> 2019</span> <br>
-
-                                 </p>
-
-                             </li>
-
-
-                             </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-
-            </section><div class="line"></div>
-          </div>
-         <!--End Awards Section -->
-
-         <!-- Awards  Section -->
-          <div class="tm-section-wrap bg-white text-justify">
-            <section id="Gallery" class="row tm-section ">
-              <div class=" col-xl-12 ">
-                <div class="w-100 tm-double-border-1 tm-border-gray ">
-                  <div class="tm-double-border-2 tm-border-gray tm-box-pad">
-                    <div class="tm-section-half mt-0 p-0">
-
-                      <h2 class="tm-section-title  tm-color-primary ">Gallery  </h2>
-
-                        <div class=" gal-container">
-                          <div class="row">
-                            <div class="col-md-8 col-sm-12 co-xl-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/01.jpg">
-                                <div class="col-md-12 description ">
-                                  <h4 style="  padding: 5px;">2019 ISEF in Phoenix, Arizona</h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-4 col-sm-12 co-xs-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/02.jpg">
-                                <div class="col-md-12 description ">
-                                  <h4 style="  padding: 5px;">2018 IJAS State Exposition in Peoria, Illinois</h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-8 col-sm-12 co-xl-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/09.jpg">
-                                <div class="col-md-12 description ">
-                                  <h4 style="  padding: 5px;">2019 BPA Nationals First Place Win in Anaheim, California</h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-4 col-sm-12 co-xs-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/03.jpg">
-                                <div class="col-md-12 description ">
-                                  <h4 >
-                                    2019 National Karate Championships 1st Place in Form & Self-Defense</h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-8 col-sm-12 co-xl-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/07.jpg">
-                                <div class="col-md-12 description ">
-                                  <h4 style="  padding: 5px;">Presentation at 2019 MIT URTC in Cambridge, Massachusetts</h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-4 col-sm-12 co-xs-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/05.jpg">
-                                <div class="col-md-12 description ">
-                                  <h4 >
-                                    2019 ISEF Booth in Robotics and Intelligent Machines Category</h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-8 col-sm-12 co-xl-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/08.jpg">
-                                <div class="col-md-12 description " >
-                                  <h4 style="  padding: 5px;">2019 JSHS at Loyola University Chicago</h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-4 col-sm-12 co-xs-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/04.jpg">
-                                <div class="col-md-12 description " style="">
-                                    <h4 style="  padding: 5px;">
-                                      2019 D211 Board Recognitions from Principal and Coach for BPA Nationals Win</h4>
-                                </div>
-                              </div>
-                            </div>
-
-
-
-                            <div class="col-md-8 col-sm-12 co-xl-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/06.jpg">
-                                <div class="col-md-12 description ">
-                                  <h4 style="  padding: 5px;" >2019 ISEF Awards Ceremony </h4>
-                                </div>
-                              </div>
-
-                            </div>
-
-
-                            <div class="col-md-4 col-sm-12 co-xl-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/14.jpg">
-                                <div class="col-md-12 description ">
-                                  <h4 style="  padding: 5px;" >2021 Black Belt Exam </h4>
-                                </div>
-                              </div>
-
-                            </div>
-
-
-
-                            <div class="col-md-8 col-sm-12 co-xl-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/12.jpg">
-                                <div class="col-md-12 description " >
-                                  <h4 style="  padding: 5px;">2019 IEEE MIT URTC </h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-4 col-sm-12 co-xs-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/10.jpg">
-                                <div class="col-md-12 description " style="">
-                                    <h4 style=" ">
-                                      2019 Northwestern High School Project Showcase in Evanston, Illinois</h4>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="col-md-8 col-sm-12 co-xl-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/13.jpg">
-                                <div class="col-md-12 description " >
-                                  <h4 style="  padding: 5px;">Met Congressman Raja Krishnamoorthi to discuss anti-bullying policy in 2019  </h4>
-                                </div>
-                              </div>
-
-                            </div>
-                            <div class="col-md-4 col-sm-12 co-xs-12 gal-item">
-                              <div class="box">
-                                <img src="img/Photos/11.jpg">
-                                <div class="col-md-12 description " style="">
-                                    <h4 style="">
-                                    2020 IJAS Regionals </h4>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-
-
-
-
-
-                </div>
-              </div>
-
-
-            </section><div class="line"></div>
-          </div>
-         <!--End Awards Section
-
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#4">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/4.jpg">
-             </a>
-             <div class="modal fade" id="4" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/4.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the fourth one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#5">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/5.jpg">
-             </a>
-             <div class="modal fade" id="5" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/5.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the fifth one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#6">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/6.jpg">
-             </a>
-             <div class="modal fade" id="6" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/6.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the sixth one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#7">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/7.jpg">
-             </a>
-             <div class="modal fade" id="7" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/7.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the seventh one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#8">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/8.jpg">
-             </a>
-             <div class="modal fade" id="8" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/8.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the eighth one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#9">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/9.jpg">
-             </a>
-             <div class="modal fade" id="9" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/9.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the ninth one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-8 col-sm-12 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#10">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/10.jpg">
-             </a>
-             <div class="modal fade" id="10" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/10.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the tenth one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#11">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/11.jpg">
-             </a>
-             <div class="modal fade" id="11" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/11.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the leventh one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#12">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/12.jpg">
-             </a>
-             <div class="modal fade" id="12" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/12.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the 12th one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#13">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/13.jpg">
-             </a>
-             <div class="modal fade" id="13" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/13.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the 13th one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#14">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/14.jpg">
-             </a>
-             <div class="modal fade" id="14" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/14.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the 14th one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#15">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/15.jpg">
-             </a>
-             <div class="modal fade" id="15" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/15.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the 15th one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-         <div class="col-md-4 col-sm-6 co-xs-12 gal-item">
-           <div class="box">
-             <a href="#" data-toggle="modal" data-target="#16">
-               <img src="http://nabeel.co.in/files/bootsnipp/gallery/16.jpg">
-             </a>
-             <div class="modal fade" id="16" tabindex="-1" role="dialog">
-               <div class="modal-dialog" role="document">
-                 <div class="modal-content">
-                     <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
-                   <div class="modal-body">
-                     <img src="http://nabeel.co.in/files/bootsnipp/gallery/16.jpg">
-                   </div>
-                     <div class="col-md-12 description">
-                       <h4>This is the 16th one on my Gallery</h4>
-                     </div>
-                 </div>
-               </div>
-             </div>
-           </div>
-         </div>
-
-
-
-
-
-
-       -->
-
-
-
-
-
-
-
-
-
-
-
-
-   <!-- Contact Section -->
-          <div class="tm-section-wrap bg-white text-justify">
-            <section id="contact" class="row tm-section ">
-              <div class=" col-xl-12 ">
-                <div class="w-100 tm-double-border-1 tm-border-gray ">
-                  <div class="tm-double-border-2 tm-border-gray tm-box-pad">
-                    <div class="tm-section-half mt-0 p-0">
-                      <h2 class="tm-section-title tm-color-primary mb-2">Contact Me</h2>
-                      <p class="mb-1 des">
-                        Phone Number: 224-508-9318 <br>
-                          Email: sankired@caltech.edu
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-
-            </section>
-          </div>
-   <!--End Contact Section -->
-        </main>
-      </div>
-    </div>
-    <script src="js/jquery.min.js"></script>
-    <script src="js/jquery.singlePageNav.min.js"></script>
-    <script src="js/parallax.min.js"></script>
-    <script src="slick/slick.min.js"></script>
-    <script src="js/jquery.magnific-popup.min.js"></script>
-    <script src="js/templatemo-scripts.js"></script>
+          <h4>Sahithi Ankireddy</h4>
+          <ul class="nav flex-column tm-main-nav">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="tm-social-links">
+          <a target="_blank" href="https://github.com/sahithiankireddy14"><i class="fab fa-github"></i></a>
+          <a target="_blank" href="https://www.linkedin.com/in/sahithiankireddy/"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <footer>
+          <p>Copyright 2024</p>
+          <p>Sahithi Ankireddy</p>
+        </footer>
+      </nav>
+
+    <!-- Main Content -->
+    <main>
+      <!-- About Section -->
+      <section id="about" class="tm-section">
+        <h2 class="tm-section-title">About Me</h2>
+        <p>
+          <b>I’m Sahithi, </b> an fourth-year undergraduate student at Caltech pursuing a B.S. in Computer
+          Science with a minor in Information and Data Science. My research interests lie in
+          multimodal machine learning (e.g., vision-language), interpretability, and applications in
+          healthcare. Leveraging the complexities of healthcare data, I aim to drive progress in
+          multimodal machine learning while addressing key clinical challenges.
+        </p>
+  
+     <p class="mb-0" id="cv">
+            Here's my <a href="https://github.com/sahithiankireddy14/sahithiankireddy14.github.io/blob/main/pdf%20files/cv_nov2024.pdf"> CV </a> and my
+            <a href="#contact" style="color: #7a92fa;font-style: normal"> contact info. </a>
+        </p>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="tm-section">
+        <h2 class="tm-section-title">Experience</h2>
+      
+        <p class="mb-1"><b>Research Fellow – Stanford Medical AI & Computer Vision Lab</b></p>
+        <p class="des">June 2024 – Present</p>
+        <p class="des">
+            Finding natural language differences between sets of radiology chest X-rays with a focus on addressing
+            domain shift, locality understanding, and reasoning over large sets. Implemented a domain-specific two-stage proposer-ranker approach, combining image captioning with large
+            language models to propose differences based on both visual data and corresponding captions. 
+        </p>
+      
+        <p class="mb-1"><b>Research Fellow – Caltech Computational Vision Lab</b></p>
+        <p class="des">May 2023 – Sep 2023</p>
+        <p class="des">
+          Investigated geometry of CLIP’s vision-language embeddings and studied the modality gap.  Developed a novel pipeline that combined dimensionality reduction, spectral clustering, decomposition, and
+          latent vector similarity analysis.
+        </p>
+      
+        <p class="mb-1"><b>Research Intern – NASA JPL</b></p>
+        <p class="des">Sep 2022 – April 2023</p>
+        <p class="des">
+          Built an interpretable machine learning pipeline for Martian frost detection. Applied Grad-CAM and TCAV for local and global explainability.
+        </p>
+      
+        <p class="mb-1"><b>STEP Intern – Google</b></p>
+        <p class="des">June 2022 – Sep 2022</p>
+        <p class="des">
+          Designed and implemented a full-stack internal dashboard tool for analyzing remote procedure calls. Built a C++ backend and a JavaScript, HTML, and CSS frontend for querying and data visualization.
+        </p>
+      
+        <p class="mb-1"><b>Research Assistant – University of Chicago</b></p>
+        <p class="des">June 2021 – Aug 2021</p>
+        <p class="des">
+          Explored self-driving car pipelines and built a cloud-based pipeline for real-time testing. Utilized CHI@Edge for edge computing
+          and Docker for containerized deployment as part of the Chameleon Cloud team.
+        </p>
+      </section>
+      
+      <!-- Publications Section -->
+<!-- Publications Section -->
+<section id="publications" class="tm-section">
+    <h2 class="tm-section-title">Publications</h2>
+    <ol>
+      <li>
+        <b>S. Ankireddy </b>, Y. Zhang, X. Wang, M. Varma, H. Guo, C. Langlotz, and S. Yeung-Levy, 
+        RadDiff: Describing Differences in Radiology Image Sets with Natural Language, <i>Machine Learning for Health (ML4H)</i>, 2024. <br />
+        <!-- <a href="https://arxiv.org/abs/2011.08185" class="btn">Paper</a> -->
+      </li>
+      <li>
+        <b>S. Ankireddy</b>, S. Lu, G. Doran, U. Rebbapragada, S. Diniega, J. Widmer, and M. Wronkiewicz, 
+        Interpretable Machine Learning for Martian Frost Detection, <i>6th Planetary Data Workshop</i>, 2023. <br />
+       <a href="https://www.hou.usra.edu/meetings/planetdata2023/pdf/704.pdf" class="btn">Paper</a>
+      </li>
+      <li>
+        <b>Sahithi Ankireddy</b>, Assistive Diagnostic Tool for Brain Tumor Detection using Computer Vision, 
+        <i>2020 IEEE MIT Undergraduate Research Technology Conference (URTC)</i>, Cambridge, MA, USA, 2020, pp. 1-4, 
+        doi: 10.1109/URTC51696.2020.9668906. <br />
+        <a href="https://doi.org/10.1109/URTC51696.2020.9668906" class="btn">Paper</a>
+      </li>
+      <li>
+        <b>Sahithi Ankireddy</b>, A Novel Approach to the Diagnosis of Heart Disease using Machine Learning and Deep Neural Networks, 
+        <i>2019 IEEE MIT Undergraduate Research Technology Conference (URTC)</i>, Cambridge, MA, USA, 2019, pp. 1-4, 
+        doi: 10.1109/URTC49097.2019.9660581. <br />
+        <a href="https://doi.org/10.1109/URTC49097.2019.9660581" class="btn">Paper</a>
+      </li>
+    </ol>
+  </section>
+  
+ 
+
+      <!-- Contact Section -->
+      <section id="contact" class="tm-section">
+        <h2 class="tm-section-title">Contact Me</h2>
+        <p class="des">
+           Please feel free to reach out to me!
+          </p>
+        <p>Email: <a href="mailto:sankired@caltech.edu">sankired@caltech.edu</a></p>
+      </section>
+    </main>
   </body>
 </html>
