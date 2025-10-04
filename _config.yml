@@ -1,14 +1,12 @@
 title: "Sahithi Ankireddy"
-description: "Multimodal ML · Clinical AI"
+description: "Multimodal ML | Interpretability | Healthcare Applications"
 remote_theme: alshedivat/al-folio
-
-# ---- IMPORTANT: set these correctly ----
-url: "https://<your-username>.github.io"   # user site
-baseurl: ""                                # "" for user site; "/repo-name" for a project site
+url: "https://sahithiankireddy14.github.io"
+baseurl: ""  # keep empty for user site (username.github.io), or set to "/repo-name" for a project site
 
 author:
   name: "Sahithi Ankireddy"
-  email: "<you>@stanford.edu"
+  email: "sankired@stanford.edu"
   github: "sahithiankireddy14"
   linkedin: "sahithiankireddy"
 
@@ -17,6 +15,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-remote-theme
   - jekyll-include-cache
+
 
 # Use YAML-based publications; no jekyll-scholar required.
 # Force all pages to use the 'default' layout to avoid theme layouts that call {% bibliography %}.
@@ -34,3 +33,4 @@ collections:
   news:
     output: true
     permalink: /news/:path/
+
