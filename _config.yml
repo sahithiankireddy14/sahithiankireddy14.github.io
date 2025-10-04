@@ -2,6 +2,7 @@ title: "Sahithi Ankireddy"
 description: "Multimodal ML | Interpretability | Healthcare Applications"
 remote_theme: alshedivat/al-folio
 url: "https://sahithiankireddy14.github.io"
+baseurl: ""  # keep empty for user site (username.github.io), or set to "/repo-name" for a project site
 
 author:
   name: "Sahithi Ankireddy"
@@ -12,8 +13,9 @@ author:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-remote-theme
+  - jekyll-include-cache
   - jekyll-scholar
-
 
 scholar:
   style: apa
