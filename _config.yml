@@ -1,12 +1,14 @@
 title: "Sahithi Ankireddy"
-description: "Multimodal ML | Interpretability | Healthcare Applications"
+description: "Multimodal ML · Clinical AI"
 remote_theme: alshedivat/al-folio
-url: "https://sahithiankireddy14.github.io"
-baseurl: ""  # keep empty for user site (username.github.io), or set to "/repo-name" for a project site
+
+# ---- IMPORTANT: set these correctly ----
+url: "https://<your-username>.github.io"   # user site
+baseurl: ""                                # "" for user site; "/repo-name" for a project site
 
 author:
   name: "Sahithi Ankireddy"
-  email: "sankired@stanford.edu"
+  email: "<you>@stanford.edu"
   github: "sahithiankireddy14"
   linkedin: "sahithiankireddy"
 
@@ -15,11 +17,20 @@ plugins:
   - jekyll-seo-tag
   - jekyll-remote-theme
   - jekyll-include-cache
-  - jekyll-scholar
 
-scholar:
-  style: apa
-  locale: en
-  source: _bibliography
-  bibliography: references.bib
-  bibliography_template: bib
+# Use YAML-based publications; no jekyll-scholar required.
+# Force all pages to use the 'default' layout to avoid theme layouts that call {% bibliography %}.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Collections commonly used by al-folio (optional)
+collections:
+  projects:
+    output: true
+    permalink: /projects/:path/
+  news:
+    output: true
+    permalink: /news/:path/
