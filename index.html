@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahithi Ankireddy</title>
+  <meta name="description" content="Sahithi Ankireddy — M.S. student in Computer Science at Stanford. LLM reasoning over structured and clinical data.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #fff;
+      color: #222;
+      font-family: "Lato", Verdana, Helvetica, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    a { color: #1772d0; text-decoration: none; }
+    a:hover, a:focus { color: #f09228; }
+    main { max-width: 800px; margin: 0 auto; padding: 24px 16px 48px; }
+
+    .intro { display: flex; gap: 32px; align-items: center; }
+    .intro-text { flex: 1 1 auto; min-width: 0; }
+    .intro img {
+      flex: 0 0 auto;
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 30%;
+    }
+    h1 { font-size: 32px; font-weight: 400; text-align: center; margin: 8px 0 16px; }
+    .links { text-align: center; margin-top: 16px; }
+    .links a { white-space: nowrap; }
+
+    h2 { font-size: 22px; font-weight: 400; margin: 40px 0 8px; }
+    p { margin: 0 0 12px; }
+
+    .pub { margin: 0 0 16px; }
+    .pub-title { font-weight: 700; }
+    .pub-meta { color: #444; }
+    .me { font-weight: 700; color: #222; }
+
+    .job { display: flex; align-items: center; gap: 24px; margin: 0 0 20px; }
+    .job .logo { flex: 0 0 140px; display: flex; align-items: center; }
+    .job .logo img { max-width: 140px; max-height: 36px; }
+    .job .role { font-weight: 700; }
+    .job .meta { color: #555; }
+
+    footer { margin-top: 48px; font-size: 13px; color: #888; text-align: right; }
+
+    @media (max-width: 600px) {
+      .intro { flex-direction: column-reverse; gap: 8px; }
+      .intro img { width: 160px; height: 160px; }
+      .job { gap: 16px; }
+      .job .logo { flex-basis: 96px; }
+      .job .logo img { max-width: 96px; max-height: 28px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <section class="intro">
+    <div class="intro-text">
+      <h1>Sahithi Ankireddy</h1>
+      <p>
+        Hi! I am an M.S. student in Computer Science at Stanford, supported by the NSF Graduate Research Fellowship.
+        I work with Prof. Emily Alsentzer on improving how LLMs reason over structured EHR data.
+        Most recently, at Snowflake AI Research, I've focused on context engineering and evolutionary
+        agentic harness optimization for large-scale data engineering tasks.
+      </p>
+      <p>
+        I received my B.S. in Computer Science with a minor in Data Science from Caltech. Previously, I
+        worked on vision-language understanding for radiology with Prof. Serena Yeung-Levy, on multimodal
+        representations in CLIP with Prof. Pietro Perona, and on explainable machine learning for planetary
+        science at NASA JPL.
+      </p>
+      <p class="links">
+        <a href="mailto:sankired@stanford.edu">Email</a> &nbsp;/&nbsp;
+        <a href="https://github.com/sahithiankireddy14">GitHub</a> &nbsp;/&nbsp;
+        <a href="https://www.linkedin.com/in/sahithiankireddy/">LinkedIn</a>
+      </p>
+    </div>
+    <img src="assets/img/headshot.jpg" alt="Photo of Sahithi Ankireddy">
+  </section>
+
+  <h2>Recent Publications</h2>
+
+  <div class="pub">
+    <div class="pub-title">ClinPath: A General-Purpose Knowledge Graph with LLM Reasoning for Understanding Clinical Interactions</div>
+    <div class="pub-meta"><span class="me">S. Ankireddy</span>, P. Sehgal, A. Wierman &middot; Machine Learning for Health (ML4H) Proceedings, 2025</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title">RadDiff: Describing Differences in Radiology Image Sets with Natural Language</div>
+    <div class="pub-meta"><span class="me">S. Ankireddy</span>, Y. Zhang, X. Wang, M. Varma, H. Guo, C. Langlotz, S. Yeung-Levy &middot; Machine Learning for Health (ML4H) Findings, 2024</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title">Interpretable Machine Learning for Martian Frost Detection</div>
+    <div class="pub-meta"><span class="me">S. Ankireddy</span>, S. Lu, G. Doran, U. Rebbapragada, S. Diniega, J. Widmer, M. Wronkiewicz &middot; 6th Planetary Data Workshop, 2023</div>
+  </div>
+
+  <h2>Recent Industry Experience</h2>
+
+  <div class="job">
+    <div class="logo"><img src="assets/img/snowflake.svg" alt="Snowflake"></div>
+    <div><span class="role">Research Scientist</span><br><span class="meta">Snowflake AI Research &middot; 2026</span></div>
+  </div>
+
+  <div class="job">
+    <div class="logo"><img src="assets/img/point72.png" alt="Point72"></div>
+    <div><span class="role">AI Engineer</span><br><span class="meta">Point72 &middot; Summer 2026</span></div>
+  </div>
+
+  <footer>Layout adapted from <a href="https://github.com/jonbarron/website">Jon Barron's template</a>.</footer>
+
+</main>
+</body>
+</html>
